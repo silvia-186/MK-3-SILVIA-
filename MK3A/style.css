@@ -1,0 +1,317 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Navbar */
+  .navbar {
+    background: #4b0082;
+    color: white;
+    padding: 15px 40px;
+  }
+  
+  .navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+  }
+  .logo span {
+    color: yellow;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  .nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .nav-btn .btn-outline,
+  .nav-btn .btn-primary {
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-left: 10px;
+  }
+  .btn-outline {
+    border: 1px solid white;
+    color: white;
+  }
+  .btn-primary {
+    background: yellow;
+    color: black;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: #5a189a;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  .hero h2 {
+    font-size: 28px;
+  }
+  .highlight {
+    color: yellow;
+  }
+  .hero-filters {
+    margin: 20px 0;
+  }
+  .hero-filters button {
+    padding: 8px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: white;
+    color: #4b0082;
+    font-weight: 500;
+  }
+  .search-box {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+  }
+  .search-box input {
+    padding: 10px;
+    width: 60%;
+    border-radius: 6px 0 0 6px;
+    border: none;
+  }
+  .search-box button {
+    padding: 10px;
+    background: yellow;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+  }
+  
+  /* Filters */
+  .filters {
+    background: #f4f4f4;
+    padding: 15px;
+  }
+  .filter-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+  .filter-container select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+  }
+  
+  /* Job List Grid */
+.job-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    padding: 30px;
+  }
+  
+  /* Job Card */
+  .job-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
+    position: relative;
+    transition: all 0.3s ease;
+  }
+  .job-card:hover {
+    border-color: #6a0dad;
+    box-shadow: 0 4px 12px rgba(106,13,173,0.2);
+  }
+  
+  /* Header */
+  .job-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .company-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+  }
+  .urgent span {
+    background: black;
+    color: white;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-left: 10px;
+  }
+  .save-icon {
+    font-size: 20px;
+    color: #6a0dad;
+    cursor: pointer;
+  }
+  
+  /* Job Title & Company */
+  .job-card h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+    color: #333;
+  }
+  .company {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+  }
+  .verify {
+    color: #00b67a;
+  }
+  
+  /* Job Info */
+  .job-info {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .job-info li {
+    font-size: 14px;
+    color: #444;
+    margin: 6px 0;
+  }
+  .job-info i {
+    color: #6a0dad;
+    margin-right: 6px;
+  }
+  
+  /* Label (Status Pekerjaan) */
+  .label {
+    display: inline-block;
+    padding: 3px 8px;
+    font-size: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+  }
+  .label.penuh {
+    background: #e5d4ff;
+    color: #6a0dad;
+  }
+  .label.magang {
+    background: #d4f0ff;
+    color: #0077b6;
+  }
+  .label.kontrak {
+    background: #ffe5e5;
+    color: #d62828;
+  }
+  
+  /* Recruiter */
+  .recruiter {
+    font-size: 12px;
+    color: #777;
+    margin-top: 12px;
+    padding-top: 8px;
+    border-top: 1px solid #eee;
+  }
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    align-items: stretch; /* semua card tinggi sama */
+  }
+  
+  .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    border-radius: 16px;
+    padding: 16px;
+    background: #fff;
+  }
+
+  .container {
+    display: flex;
+    gap: 16px;
+    align-items: stretch; /* bikin sama tinggi */
+  }
+  
+  .card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  
+  
+  /* Footer */
+  footer {
+    background: #f8f8f8;
+    padding: 40px;
+  }
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+  }
+  .footer-about h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4b0082;
+  }
+  .footer-about span {
+    color: yellow;
+  }
+  .footer-about p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #555;
+  }
+  .store-buttons img {
+    height: 40px;
+    margin: 10px 5px 0 0;
+  }
+  
+  .footer-links h3,
+  .footer-contact h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #4b0082;
+  }
+  .footer-links ul {
+    list-style: none;
+  }
+  .footer-links ul li {
+    margin: 6px 0;
+  }
+  .footer-links ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+  }
+  .footer-contact p {
+    font-size: 14px;
+    margin: 8px 0;
+    color: #555;
+  }
+  .socials a {
+    margin-right: 10px;
+    font-size: 20px;
+    color: #4b0082;
+  }
+  
